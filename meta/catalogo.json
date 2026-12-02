@@ -147,15 +147,16 @@
       "materia": "seguridad",
       "jurisdiccion": "puebla",
       "estado": "vigente",
-      "fecha_documento": null,
-      "ultima_reforma": null,
+      "fecha_documento": "2014-03-14",
+      "ultima_reforma": "2024-12-31",
       "fuente": "Periódico Oficial del Estado de Puebla",
       "archivos": {
         "pdf": "fuentes/puebla/ley-seguridad-privada/",
         "md": "texto/puebla/ley-seguridad-privada.md",
         "json": "datos/puebla/ley-seguridad-privada.json"
       },
-      "procesado": false
+      "procesado": true,
+      "total_articulos": 51
     }
   ]
 }
