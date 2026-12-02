@@ -1,0 +1,161 @@
+{
+  "proyecto": "Leyes Clave México — Artículos",
+  "mantenedor": "Factor Clave Analytics",
+  "ultima_actualizacion": "2026-12-02",
+  "jurisdicciones": ["puebla"],
+  "leyes": [
+    {
+      "id": "puebla/codigo-civil",
+      "nombre": "Código Civil para el Estado Libre y Soberano de Puebla",
+      "nombre_corto": "CC Puebla",
+      "materia": "civil",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-civil/",
+        "md": "texto/puebla/codigo-civil.md",
+        "json": "datos/puebla/codigo-civil.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/codigo-procedimientos-civiles",
+      "nombre": "Código de Procedimientos Civiles para el Estado Libre y Soberano de Puebla",
+      "nombre_corto": "CPC Puebla",
+      "materia": "civil-procesal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2017-12-29",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-procedimientos-civiles/",
+        "md": "texto/puebla/codigo-procedimientos-civiles.md",
+        "json": "datos/puebla/codigo-procedimientos-civiles.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/codigo-procedimientos-penales",
+      "nombre": "Código de Procedimientos Penales para el Estado Libre y Soberano de Puebla",
+      "nombre_corto": "CPP Puebla",
+      "materia": "penal-procesal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2016-03-17",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-procedimientos-penales/",
+        "md": "texto/puebla/codigo-procedimientos-penales.md",
+        "json": "datos/puebla/codigo-procedimientos-penales.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/codigo-fiscal-municipal",
+      "nombre": "Código Fiscal Municipal del Estado de Puebla",
+      "nombre_corto": "CFM Puebla",
+      "materia": "fiscal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2017-01-16",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-fiscal-municipal/",
+        "md": "texto/puebla/codigo-fiscal-municipal.md",
+        "json": "datos/puebla/codigo-fiscal-municipal.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/codigo-conducta-pj",
+      "nombre": "Código de Conducta del Poder Judicial del Estado de Puebla",
+      "nombre_corto": "Código de Conducta PJ Puebla",
+      "materia": "judicial",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2025-07-31",
+      "ultima_reforma": null,
+      "fuente": "Poder Judicial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-conducta-pj/",
+        "md": "texto/puebla/codigo-conducta-pj.md",
+        "json": "datos/puebla/codigo-conducta-pj.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/ley-organica-poder-judicial",
+      "nombre": "Ley Orgánica del Poder Judicial del Estado de Puebla",
+      "nombre_corto": "LOPJ Puebla",
+      "materia": "judicial",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2026-03-15",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-organica-poder-judicial/",
+        "md": "texto/puebla/ley-organica-poder-judicial.md",
+        "json": "datos/puebla/ley-organica-poder-judicial.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/ley-aranceles-abogados",
+      "nombre": "Ley de Aranceles para el Cobro de Honorarios de los Abogados o Licenciados en Derecho del Estado de Puebla",
+      "nombre_corto": "Ley de Aranceles Puebla",
+      "materia": "honorarios",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2022-07-01",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-aranceles-abogados/",
+        "md": "texto/puebla/ley-aranceles-abogados.md",
+        "json": "datos/puebla/ley-aranceles-abogados.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/ley-de-catastro",
+      "nombre": "Ley de Catastro del Estado de Puebla",
+      "nombre_corto": "Ley de Catastro Puebla",
+      "materia": "catastral",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": "2020-10-02",
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-de-catastro/",
+        "md": "texto/puebla/ley-de-catastro.md",
+        "json": "datos/puebla/ley-de-catastro.json"
+      },
+      "procesado": false
+    },
+    {
+      "id": "puebla/ley-seguridad-privada",
+      "nombre": "Ley de Seguridad Privada del Estado Libre y Soberano de Puebla",
+      "nombre_corto": "LSP Puebla",
+      "materia": "seguridad",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": null,
+      "fuente": "Periódico Oficial del Estado de Puebla",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-seguridad-privada/",
+        "md": "texto/puebla/ley-seguridad-privada.md",
+        "json": "datos/puebla/ley-seguridad-privada.json"
+      },
+      "procesado": false
+    }
+  ]
+}
