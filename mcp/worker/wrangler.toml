@@ -1,0 +1,11 @@
+name = "leyes-mexico-mcp"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "leyes"
+# Pega aquí el id que te da: npx wrangler d1 create leyes
+database_id = "REEMPLAZAR_CON_EL_ID_DE_D1"
+
+# El token NO va aquí. Se guarda como secreto:  npx wrangler secret put MCP_TOKEN
