@@ -1,8 +1,10 @@
 {
   "proyecto": "Leyes Clave México — Artículos",
   "mantenedor": "Factor Clave Analytics",
-  "ultima_actualizacion": "2026-12-02",
-  "jurisdicciones": ["puebla"],
+  "ultima_actualizacion": "2026-12-13",
+  "jurisdicciones": [
+    "puebla"
+  ],
   "leyes": [
     {
       "id": "puebla/codigo-civil",
@@ -12,14 +14,16 @@
       "jurisdiccion": "puebla",
       "estado": "vigente",
       "fecha_documento": null,
-      "ultima_reforma": null,
+      "ultima_reforma": "2026-07-28",
       "fuente": "Periódico Oficial del Estado de Puebla",
       "archivos": {
         "pdf": "fuentes/puebla/codigo-civil/",
         "md": "texto/puebla/codigo-civil.md",
         "json": "datos/puebla/codigo-civil.json"
       },
-      "procesado": false
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Civil_para_el_Estado_Libre_y_Soberano_de_Puebla.pdf",
+      "total_articulos": 3628
     },
     {
       "id": "puebla/codigo-procedimientos-civiles",
@@ -29,14 +33,16 @@
       "jurisdiccion": "puebla",
       "estado": "vigente",
       "fecha_documento": "2017-12-29",
-      "ultima_reforma": null,
+      "ultima_reforma": "2017-12-29",
       "fuente": "Periódico Oficial del Estado de Puebla",
       "archivos": {
         "pdf": "fuentes/puebla/codigo-procedimientos-civiles/",
         "md": "texto/puebla/codigo-procedimientos-civiles.md",
         "json": "datos/puebla/codigo-procedimientos-civiles.json"
       },
-      "procesado": false
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Procedimientos_Civiles-_para_el_Estado_Libre_y_Soberano_de_Puebla_29122017.pdf",
+      "total_articulos": 907
     },
     {
       "id": "puebla/codigo-procedimientos-penales",
@@ -97,14 +103,16 @@
       "jurisdiccion": "puebla",
       "estado": "vigente",
       "fecha_documento": "2026-03-15",
-      "ultima_reforma": null,
+      "ultima_reforma": "2026-03-15",
       "fuente": "Periódico Oficial del Estado de Puebla",
       "archivos": {
         "pdf": "fuentes/puebla/ley-organica-poder-judicial/",
         "md": "texto/puebla/ley-organica-poder-judicial.md",
         "json": "datos/puebla/ley-organica-poder-judicial.json"
       },
-      "procesado": false
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Judicial_del_Estado_de_Puebla_T5_15032026.pdf",
+      "total_articulos": 178
     },
     {
       "id": "puebla/ley-aranceles-abogados",
@@ -114,14 +122,16 @@
       "jurisdiccion": "puebla",
       "estado": "vigente",
       "fecha_documento": "2022-07-01",
-      "ultima_reforma": null,
+      "ultima_reforma": "2022-07-01",
       "fuente": "Periódico Oficial del Estado de Puebla",
       "archivos": {
         "pdf": "fuentes/puebla/ley-aranceles-abogados/",
         "md": "texto/puebla/ley-aranceles-abogados.md",
         "json": "datos/puebla/ley-aranceles-abogados.json"
       },
-      "procesado": false
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Aranceles_para_el_cobro_de_honorarios_de_los_Abogados_o_Licenciados_en_Derecho_del_Estado_de_Puebla_EV_01072022.pdf",
+      "total_articulos": 36
     },
     {
       "id": "puebla/ley-de-catastro",

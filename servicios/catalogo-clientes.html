@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo de servicios FCA</title>
+<meta name="claude:search" content="Catálogo de servicios de peritaje telefónico, análisis de registros de llamadas, seguridad de redes, cumplimiento de datos personales, automatización y capacitación. Muestra siete líneas de servicio filtrables por tipo de cliente, el método de trabajo y los límites legales. Parece un folleto comercial técnico con un diagrama de sectores de antena celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical services brochure for lawyers, companies and families
+   IDEA an atlas plate of a cell site: the sector that served a call is an area, never a point
+   PICTURE large three-sector radio base with timing-advance rings and a probable-area cloud
+   COLOUR deep sea ground in the top band, white body, sky blue support, signal pink accent
+   TYPE Hanken Grotesk 300 very large + Hanken Grotesk text
+   LAYOUT title across the top, drawing full width beneath with its key at right; phone: title, drawing, key */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07182c);--ink:light-dark(#0c1c30,#e6eef7);--mute:light-dark(#4a5a6c,#9fb2c6);--rule:light-dark(#d9e2ec,#1d3653);--card:light-dark(#f3f7fb,#0c2340);--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--pinkInk:light-dark(#c4194c,#ff7da2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--sea);color:#eaf4ff;padding-bottom:24px}
+.hero h1{font-weight:300;font-size:clamp(34px,5.2vw,58px);line-height:1.05;letter-spacing:-.02em;margin:0 0 16px;max-width:17em;text-wrap:balance}
+.lead{font-size:18px;max-width:62ch;color:#c9dcef;margin:0}
+.plate{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:32px;margin-top:32px;align-items:stretch}
+.fig{position:relative;min-height:380px;border:1px solid #1f4266;border-radius:6px;background:#0c2b4b}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:grid;gap:18px;align-content:center}
+.key div{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.key i{display:block;width:28px;height:16px;border-radius:3px;margin-top:4px}
+.key b{display:block;font-weight:600;color:#fff}
+.key span{color:#b7cde3;font-size:15px}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--rule);background:var(--bg)}
+nav.scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:4px;font-weight:600;font-size:15px}
+nav.scroll a:hover,nav.scroll a:focus-visible{background:var(--card)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.sub{color:var(--mute);max-width:66ch;margin:0 0 24px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+:root[data-theme=dark] .filters button[aria-pressed=true]{background:var(--sky);color:#06203a;border-color:var(--sky)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .filters button[aria-pressed=true]{background:var(--sky);color:#06203a;border-color:var(--sky)}}
+button:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:28px;padding:26px 0;border-top:1px solid var(--rule)}
+.line h3{font-size:22px;line-height:1.15;margin:0 0 6px;font-weight:600}
+.line p{margin:0;color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-weight:700;color:var(--pinkInk);font-size:15px;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);border-bottom:1px solid var(--rule);padding:8px 10px 8px 0}
+td{vertical-align:top;padding:12px 10px 12px 0;border-bottom:1px solid var(--rule)}
+td:first-child{font-weight:600;width:30%}
+tr:last-child td{border-bottom:0}
+.empty{color:var(--mute);padding:20px 0}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:8px;counter-reset:s}
+.st{position:relative;padding:44px 16px 0 0}
+.st::before{content:"";position:absolute;left:0;right:0;top:14px;height:4px;background:var(--sky)}
+.st::after{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--sea)}
+:root[data-theme=dark] .st::after{border-color:var(--sky)}
+.st:last-child::before{right:auto;width:20px}
+.st h4{margin:0 0 6px;font-size:17px}
+.st p{margin:0;font-size:15px;color:var(--mute)}
+.no{background:var(--card)}
+.nolist{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px}
+.nolist div{background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:16px}
+.nolist b{display:block;margin-bottom:4px}
+.nolist span{color:var(--mute);font-size:15px}
+.foot{background:var(--sea);color:#dbeaf8}
+.foot h2{color:#fff}
+.foot .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:24px;margin-top:20px}
+.foot small{display:block;color:#9fbad4;font-size:13px;margin-top:28px}
+@media(max-width:860px){.plate{grid-template-columns:minmax(0,1fr)}.key{grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}.line{grid-template-columns:minmax(0,1fr);gap:12px}.route{grid-template-columns:minmax(0,1fr)}.st{padding:0 0 18px 40px}.st::before{left:8px;top:0;bottom:0;right:auto;width:4px;height:auto}.st:last-child::before{display:none}.st::after{top:0}}
+@media(max-width:600px){.fig{min-height:300px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;padding:3px 0;width:auto}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute);font-weight:400}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes ping{from{opacity:.95}to{opacity:.35}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <h1>Datos telefónicos y digitales convertidos en evidencia que se sostiene en audiencia</h1>
+    <p class="lead">Peritaje de telecomunicaciones, seguridad de redes y cumplimiento legal-digital en Puebla. Trabajamos con método reproducible, cadena de custodia y sólo sobre información obtenida por vías lícitas.</p>
+    <div class="plate">
+      <div class="fig" id="fig" role="img" aria-label="Diagrama de una radiobase con tres sectores. El sector que atendió la llamada está resaltado y el área probable del teléfono es una nube dentro de una banda de distancia, no un punto."><svg id="svg"></svg></div>
+      <div class="key">
+        <div><i style="background:#ff5c8a"></i><p style="margin:0"><b>Sector que atendió</b><span>La sábana registra la celda, no la posición del teléfono.</span></p></div>
+        <div><i style="background:linear-gradient(90deg,#8fd3ff55,#8fd3ff)"></i><p style="margin:0"><b>Bandas de Timing Advance</b><span>Acotan la distancia en franjas de unos 78 m en LTE, nunca un punto.</span></p></div>
+        <div><i style="background:radial-gradient(#ffffff,#ffffff00 70%)"></i><p style="margin:0"><b>Área compatible</b><span>Así expresamos la ubicación en un dictamen: un área probable con sus límites escritos.</span></p></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Secciones">
+  <a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#limites">Lo que no hacemos</a><a href="#contacto">Contacto</a>
+</nav>
+
+<section class="band" id="servicios">
+  <div class="in">
+    <h2>Siete líneas de servicio</h2>
+    <p class="sub">Elige tu perfil para ver sólo lo que aplica a tu caso. Cada servicio se cotiza según volumen de datos, periodo y urgencia.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por tipo de cliente"></div>
+    <div id="lines"></div>
+  </div>
+</section>
+
+<section class="band" id="metodo" style="padding-top:0">
+  <div class="in">
+    <h2>Cada conclusión se puede rastrear hasta la fila original</h2>
+    <p class="sub">Seguimos ISO/IEC 27037 y 27042, las notas técnicas de SWGDE y, como referencia voluntaria, el estándar británico FSA DIG 200 para análisis de celdas.</p>
+    <div class="route" id="route"></div>
+  </div>
+</section>
+
+<section class="band no" id="limites">
+  <div class="in">
+    <h2>Lo que no hacemos, y por qué te conviene</h2>
+    <p class="sub">Una prueba obtenida fuera de la ley se cae y contamina el caso. Estos límites están en cada contrato.</p>
+    <div class="nolist" id="nolist"></div>
+  </div>
+</section>
+
+<footer class="band foot" id="contacto">
+  <div class="in">
+    <h2>Factor Clave Analytics · Puebla</h2>
+    <div class="cols">
+      <p style="margin:0"><b>Primera revisión</b><br>Enviamos una lista de verificación para saber si el material es analizable y qué preguntas puede responder.</p>
+      <p style="margin:0"><b>Confidencialidad</b><br>Aviso de privacidad conforme a la LFPDPPP 2025, datos cifrados y procesados en equipo controlado, nunca en nubes públicas con datos identificables.</p>
+      <p style="margin:0"><b>Marco vigente</b><br>Art. 16 CPEUM, art. 183 LMTR, art. 303 CNPP, tesis 1a. VI/2024 y AR 193/2026 de la SCJN.</p>
+    </div>
+    <small>Información general de servicios. No constituye asesoría jurídica; cada encargo se acepta tras verificar el origen lícito del material. Actualizado a diciembre de 2026.</small>
+  </div>
+</footer>
+
+<script>
+{
+const segs=[["todos","Todos"],["abog","Abogados"],["emp","Empresas"],["fam","Familias y colectivos"],["desp","Despachos y notarías"],["inst","Instituciones"]];
+const lines=[
+ {k:"A",t:"Peritaje y análisis forense de telecomunicaciones",d:"Sábanas de llamadas y registros de datos entregados por orden judicial.",s:[
+  ["Dictamen de análisis de sábana","Verificación de origen, hash SHA-256, normalización de números y horarios, patrones de comunicación. Dictamen con anexos reproducibles.",["abog","inst"]],
+  ["Contraperitaje","Revisión del dictamen contrario: orden judicial, cadena de custodia, zona horaria, catálogo de antenas y lenguaje de certeza. Incluye preguntas para el interrogatorio.",["abog"]],
+  ["Geolocalización histórica por celdas","Rutas, coincidencias entre líneas y zonas de pernocta, expresadas como área compatible. Mapas KML con su incertidumbre.",["abog","inst"]],
+  ["Verificación de cobertura en campo","Medición pasiva de las celdas que dan servicio en los puntos del caso, con equipo, fecha y coordenadas documentados.",["abog","inst"]],
+  ["Análisis de vínculos","Red de contactos con métricas de centralidad y grupos, filtrando bancos y servicios. Grafo interactivo con huella digital.",["abog","inst"]],
+  ["Fusión de fuentes","Línea de tiempo que une sábana, casetas, video y extracciones del teléfono obtenidas lícitamente, con coincidencias y contradicciones.",["abog","inst"]],
+  ["Acompañamiento en audiencia","Preparación del interrogatorio y contrainterrogatorio técnico.",["abog"]]]},
+ {k:"B",t:"Apoyo técnico en búsqueda de personas",d:"Con precio social. Sólo sobre lo que la Fiscalía o la Comisión de Búsqueda entregan.",s:[
+  ["Análisis para familias","Último punto conocido, cambios en la rutina, últimos contactos y reaparición del equipo, explicado en lenguaje claro.",["fam"]],
+  ["Propuesta de diligencias","Escrito técnico para pedir a la autoridad periodos más amplios, catálogo de antenas, Timing Advance o consulta por IMEI.",["fam","abog"]],
+  ["Taller para colectivos","Cómo leer una sábana, qué solicitar y qué evitar.",["fam"]]]},
+ {k:"C",t:"Seguridad telefónica y de red",d:"Para empresas y personas, sobre sus propios sistemas y datos.",s:[
+  ["Respuesta a robo de línea (SIM swap)","Cronología entre la reposición del chip y los movimientos bancarios del cliente, lista para denuncia y reclamación.",["emp"]],
+  ["Fraude en conmutador telefónico","Revisión de los registros del conmutador de la empresa: llamadas internacionales anómalas, Wangiri y abuso de troncales SIP.",["emp"]],
+  ["Evaluación de seguridad de red","Segmentación, firewall, VPN, Wi-Fi, cámaras y terminales de pago, con hallazgos priorizados.",["emp","desp"]],
+  ["Revisión de anomalías de radio","Indicadores de estaciones base falsas en tus instalaciones: celdas fuera de catálogo o degradación a 2G.",["emp","inst"]]]},
+ {k:"D",t:"Cumplimiento legal-digital",d:"Puebla y federal, con el marco de 2025-2026.",s:[
+  ["Diagnóstico de datos personales","Inventario de datos, aviso de privacidad, bases de tratamiento y medidas de seguridad conforme a la LFPDPPP 2025.",["emp","desp"]],
+  ["Política de dispositivos de la empresa","Uso de equipos y líneas corporativas sin tocar comunicaciones personales del trabajador.",["emp"]],
+  ["Flotillas y registro de líneas con CURP","Inventario de líneas corporativas, titularidad y riesgo de suspensión frente al padrón de la CRT.",["emp"]],
+  ["Plantillas actualizadas","Requerimientos y dictámenes que citan la LMTR, el CNPP y los criterios de la SCJN vigentes.",["desp","abog"]]]},
+ {k:"E",t:"Automatización y software",d:"El método convertido en herramientas que se instalan en tu equipo.",s:[
+  ["Motor de normalización de sábanas","Lee Excel, CSV y PDF de cada operador, ordena y deja trazabilidad fila por fila. Licencia anual.",["inst","abog"]],
+  ["Leyes Clave Puebla","Corpus legal por artículo, con búsqueda y aviso de reformas. Suscripción mensual.",["desp","abog","inst"]],
+  ["Tableros de casos","Estatus, plazos y hallazgos en Power BI o Looker Studio.",["desp","inst","emp"]]]},
+ {k:"F",t:"Capacitación",d:"Cursos de 4 a 16 horas, presenciales en Puebla o en línea.",s:[
+  ["Cómo leer y atacar una sábana","Para abogados penalistas. 8 horas.",["abog"]],
+  ["Marco 2026 de telecomunicaciones y datos","LMTR, CRT, LFPDPPP y SCJN. 4 horas.",["desp","abog","inst"]],
+  ["Análisis telefónico con Python","Para peritos y analistas. 16 horas.",["inst"]],
+  ["Telecomunicaciones para no ingenieros","Para abogados, jueces y ministerios públicos. 4 horas.",["inst","abog"]]]},
+ {k:"G",t:"Redes para PyMEs",d:"Infraestructura que funciona y se puede auditar.",s:[
+  ["Diseño e instalación de red","Wi-Fi, cableado, fibra, segmentación de cámaras y prioridad para voz.",["emp","desp"]],
+  ["Telefonía IP","Conmutador IP y troncales SIP con controles contra fraude.",["emp","desp"]]]}
+];
+const steps=[["Recepción","Huella SHA-256 de cada archivo antes de abrirlo y bitácora de custodia."],["Normalización","Números a formato internacional y horas a UTC con la zona horaria de cada fecha."],["Análisis","Celdas, vínculos y tiempos con parámetros escritos y resultados contrarios incluidos."],["Dictamen","Preguntas respondidas con su grado de certeza y sus limitaciones."],["Audiencia","Lo que está escrito se puede explicar de viva voz."]];
+const nos=[["Conseguir sábanas o ubicar celulares","Sólo un juez federal autoriza el acceso a esos datos."],["Comprar información a empleados de operadoras","Es delito y la prueba no se puede usar."],["Interceptar o rastrear teléfonos","No usamos simuladores de antena ni intervenimos comunicaciones."],["Vigilar a parejas, empleados o particulares","Lo prohíben la Constitución y la ley de datos personales."],["Pedir sábanas de terceros en juicios civiles, familiares o laborales","El artículo 16 constitucional excluye esas materias."],["Afirmar que alguien estuvo en un domicilio por una antena","Técnicamente no se sostiene y cae en contraperitaje."]];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fEl=document.getElementById("filters"),lEl=document.getElementById("lines");
+let cur="todos";
+try{const h=location.hash.slice(1);if(segs.some(s=>s[0]===h))cur=h;}catch(e){}
+function render(){
+ fEl.innerHTML=segs.map(([k,n])=>`<button type="button" id="f-${k}" data-k="${k}" aria-pressed="${k===cur}">${esc(n)}</button>`).join("");
+ const out=lines.map(L=>{const rows=L.s.filter(s=>cur==="todos"||s[2].includes(cur));if(!rows.length)return"";
+  return `<article class="line"><div><span class="tag">Línea ${L.k}</span><h3>${esc(L.t)}</h3><p>${esc(L.d)}</p></div><div class="scroll"><table class="stack"><thead><tr><th>Servicio</th><th>Qué incluye</th></tr></thead><tbody>${rows.map(r=>`<tr><td data-l="Servicio">${esc(r[0])}</td><td data-l="Qué incluye">${esc(r[1])}</td></tr>`).join("")}</tbody></table></div></article>`}).join("");
+ lEl.innerHTML=out||'<p class="empty">No hay servicios para este perfil.</p>';
+}
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;render();document.getElementById("f-"+cur).focus();});
+render();
+document.getElementById("route").innerHTML=steps.map(s=>`<div class="st"><h4>${esc(s[0])}</h4><p>${esc(s[1])}</p></div>`).join("");
+document.getElementById("nolist").innerHTML=nos.map(n=>`<div><b>${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join("");
+
+const s=document.getElementById("svg");
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;seed=7;
+ const cx=W*0.34,cy=H*0.62,R=Math.min(W*0.62,H*0.95);
+ const wedge=(az,w,r0,r1)=>{const a0=(az-w/2-90)*Math.PI/180,a1=(az+w/2-90)*Math.PI/180;
+  const p=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)},${(cy+r*Math.sin(a)).toFixed(1)}`;
+  return `M${p(r0,a0)} L${p(r1,a0)} A${r1},${r1} 0 0 1 ${p(r1,a1)} L${p(r0,a1)} A${r0},${r0} 0 0 0 ${p(r0,a0)}Z`};
+ let g=`<defs><radialGradient id="sk" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8fd3ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fd3ff" stop-opacity=".04"/></radialGradient><radialGradient id="pk" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5c8a" stop-opacity=".6"/><stop offset="1" stop-color="#ff5c8a" stop-opacity=".12"/></radialGradient></defs>`;
+ for(let i=1;i<7;i++){const y=H*i/7;g+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="#1d3e60" stroke-width="1"/>`}
+ for(let i=1;i<10;i++){const x=W*i/10;g+=`<line y1="0" y2="${H}" x1="${x}" x2="${x}" stroke="#1d3e60" stroke-width="1"/>`}
+ [200,320].forEach(az=>g+=`<path d="${wedge(az,110,0,R*0.62)}" fill="url(#sk)" stroke="#8fd3ff" stroke-opacity=".35"/>`);
+ g+=`<path d="${wedge(80,110,0,R*0.8)}" fill="url(#pk)" stroke="#ff5c8a" stroke-width="2"/>`;
+ const b0=R*0.40,bw=R*0.11;
+ for(let k=0;k<4;k++){const r=R*0.18+k*bw;g+=`<path d="${wedge(80,110,r,r+1.5)}" fill="#8fd3ff" opacity=".55"/>`}
+ g+=`<path d="${wedge(80,104,b0,b0+bw)}" fill="#ffffff" opacity=".16"/>`;
+ const ca=(80-90)*Math.PI/180;
+ for(let i=0;i<90;i++){const a=ca+(rnd()-.5)*1.5*(0.4+rnd()*0.6),r=b0+rnd()*bw,x=cx+r*Math.cos(a),y=cy+r*Math.sin(a);
+  g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(1.4+rnd()*2).toFixed(1)}" fill="#fff" opacity="${(.35+rnd()*.5).toFixed(2)}"/>`}
+ const tH=Math.min(H*0.34,120),tw=tH*0.22;
+ g+=`<ellipse cx="${cx}" cy="${cy+4}" rx="${tw*1.3}" ry="${tw*0.35}" fill="#061a2e" opacity=".8"/>`;
+ g+=`<path d="M${cx-tw/2},${cy} L${cx},${cy-tH} L${cx+tw/2},${cy}Z" fill="none" stroke="#e6eef7" stroke-width="2.5"/>`;
+ for(let k=1;k<4;k++){const y=cy-tH*k/4,hw=tw/2*(1-k/4);g+=`<line x1="${cx-hw}" x2="${cx+hw}" y1="${y}" y2="${y}" stroke="#e6eef7" stroke-width="1.5"/>`}
+ [-1,0,1].forEach(d=>g+=`<rect x="${cx+d*tw*0.34-3}" y="${cy-tH-2}" width="6" height="${tH*0.18}" rx="2" fill="#8fd3ff"/>`);
+ g+=`<circle cx="${cx}" cy="${cy-tH}" r="${tw*0.9}" fill="none" stroke="#ff5c8a" stroke-width="2" style="animation:ping 1.8s ease-in-out infinite alternate"/>`;
+ const hx=cx+(b0+bw*0.5)*Math.cos(ca)+R*0.07,hy=cy+(b0+bw*0.5)*Math.sin(ca)-R*0.2,hs=Math.max(14,R*0.045);
+ if(hy>hs*2){g+=`<path d="M${hx-hs},${hy} L${hx},${hy-hs} L${hx+hs},${hy} L${hx+hs},${hy+hs} L${hx-hs},${hy+hs}Z" fill="none" stroke="#e6eef7" stroke-width="2" stroke-dasharray="4 3"/>`;
+  g+=`<line x1="${hx-hs*1.4}" y1="${hy-hs*1.4}" x2="${hx+hs*1.4}" y2="${hy+hs*1.6}" stroke="#ff5c8a" stroke-width="2.5"/>`;}
+ s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
