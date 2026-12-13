@@ -24,8 +24,13 @@ No es un archivo de PDFs: es una **base de datos legal versionada**. Cada ley ex
 ├── meta/
 │   ├── catalogo.json Catálogo maestro (vigencia, materia, reformas)
 │   └── reformas/     Un JSON por reforma detectada
-└── scripts/          Pipeline: PDF → texto → JSON + validadores
+├── scripts/          Pipeline: PDF → texto → JSON + validadores
+└── mcp/              Servidor MCP: conecta la base a Claude, Gemini, Kimi… (ver mcp/README.md)
 ```
+
+## Consultarla desde cualquier IA (MCP)
+
+`mcp/` expone `b_leyes.db` como servidor MCP de solo lectura: local por stdio o en la nube con Cloudflare Workers + D1. Instrucciones en [`mcp/README.md`](mcp/README.md).
 
 ## Nomenclatura
 
