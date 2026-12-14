@@ -11,6 +11,8 @@ NO tocan en_palabras_simples ni nota_litigante. Al final se borran las filas con
 id mayor al total de artículos (por si la ley perdió artículos).
 
 Uso: python3 scripts/generar_sql.py
+     python3 scripts/generar_sql.py --solo puebla/codigo-penal,puebla/ley-de-amnistia
+       (solo esas leyes: catálogo, tablas y datos; no toca las demás filas de catalogo_leyes)
 """
 import gzip
 import json
@@ -163,6 +165,12 @@ def sql_ley(ley, arts):
 def main():
     catalogo = json.loads((RAIZ / "meta" / "catalogo.json").read_text(encoding="utf-8"))
     leyes = catalogo["leyes"]
+    if "--solo" in sys.argv:
+        solo = set(sys.argv[sys.argv.index("--solo") + 1].split(","))
+        faltan = solo - {l["id"] for l in leyes}
+        if faltan:
+            sys.exit(f"No están en el catálogo: {', '.join(sorted(faltan))}")
+        leyes = [l for l in leyes if l["id"] in solo]
     SALIDA.mkdir(exist_ok=True)
     for viejo in SALIDA.glob("*.sql*"):
         viejo.unlink()

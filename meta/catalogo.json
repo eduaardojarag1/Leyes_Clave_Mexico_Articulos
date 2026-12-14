@@ -1,7 +1,7 @@
 {
   "proyecto": "Leyes Clave México — Artículos",
   "mantenedor": "Factor Clave Analytics",
-  "ultima_actualizacion": "2026-12-13",
+  "ultima_actualizacion": "2026-12-14",
   "jurisdicciones": [
     "puebla"
   ],
@@ -167,6 +167,215 @@
       },
       "procesado": true,
       "total_articulos": 51
+    },
+    {
+      "id": "puebla/codigo-fiscal",
+      "nombre": "Código Fiscal del Estado de Puebla",
+      "nombre_corto": "CF Puebla",
+      "materia": "fiscal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2025-07-31",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-fiscal/",
+        "md": null,
+        "json": "datos/puebla/codigo-fiscal.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_del_Estado_de_Puebla_T6_31072025.pdf",
+      "total_articulos": 205
+    },
+    {
+      "id": "puebla/codigo-penal",
+      "nombre": "Código Penal del Estado Libre y Soberano de Puebla",
+      "nombre_corto": "CP Puebla",
+      "materia": "penal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2026-07-28",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-penal/",
+        "md": null,
+        "json": "datos/puebla/codigo-penal.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Penal_del_Estado_Libre_y_Soberano_de_Puebla_PDF.pdf",
+      "total_articulos": 633
+    },
+    {
+      "id": "puebla/codigo-etica-fiscalia",
+      "nombre": "Código de Ética de la Fiscalía General del Estado de Puebla",
+      "nombre_corto": "Código de Ética FGE Puebla",
+      "materia": "etica",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2025-06-03",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/codigo-etica-fiscalia/",
+        "md": null,
+        "json": "datos/puebla/codigo-etica-fiscalia.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/C%C3%B3digo_de_%C3%89tica_de_la_Fiscal%C3%ADa_General_del_Estado_de_Puebla_T2_03062025.pdf",
+      "total_articulos": 19
+    },
+    {
+      "id": "puebla/ley-de-construcciones",
+      "nombre": "Ley de Construcciones del Estado de Puebla",
+      "nombre_corto": "Ley de Construcciones Puebla",
+      "materia": "construccion",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "1935-06-18",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-de-construcciones/",
+        "md": null,
+        "json": "datos/puebla/ley-de-construcciones.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/LEY_de_construcciones_del_estado_de_puebla.pdf",
+      "total_articulos": 5
+    },
+    {
+      "id": "puebla/ley-adquisiciones",
+      "nombre": "Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal",
+      "nombre_corto": "Ley de Adquisiciones Puebla",
+      "materia": "administrativo",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2024-03-13",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-adquisiciones/",
+        "md": null,
+        "json": "datos/puebla/ley-adquisiciones.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Adquisiciones_Arrendamientos_y_Servicios_del_Sector_Publico_Estatal_y_Municipal_T6_13032024.pdf",
+      "total_articulos": 171
+    },
+    {
+      "id": "puebla/ley-de-amnistia",
+      "nombre": "Ley de Amnistía para el Estado de Puebla",
+      "nombre_corto": "Ley de Amnistía Puebla",
+      "materia": "penal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2024-10-03",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-de-amnistia/",
+        "md": null,
+        "json": "datos/puebla/ley-de-amnistia.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Amnist%C3%ADa_para_el_Estado_de_Puebla_T7_03102024.pdf",
+      "total_articulos": 20
+    },
+    {
+      "id": "puebla/ley-busqueda-personas",
+      "nombre": "Ley de Búsqueda de Personas del Estado de Puebla",
+      "nombre_corto": "Ley de Búsqueda de Personas Puebla",
+      "materia": "derechos-humanos",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2021-09-02",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-busqueda-personas/",
+        "md": null,
+        "json": "datos/puebla/ley-busqueda-personas.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Busqueda_de_Personas_del_Estado_de_Puebla_T2EV_02092021.pdf",
+      "total_articulos": 118
+    },
+    {
+      "id": "puebla/ley-extincion-dominio",
+      "nombre": "Ley de Extinción de Dominio para el Estado de Puebla",
+      "nombre_corto": "Ley de Extinción de Dominio Puebla",
+      "materia": "penal",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2015-09-01",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-extincion-dominio/",
+        "md": null,
+        "json": "datos/puebla/ley-extincion-dominio.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Extincion_de_Dominio_para_el_Estado_de_Puebla_1092015.pdf",
+      "total_articulos": 70
+    },
+    {
+      "id": "puebla/ley-gobierno-digital",
+      "nombre": "Ley de Gobierno Digital para el Estado de Puebla y sus Municipios",
+      "nombre_corto": "Ley de Gobierno Digital Puebla",
+      "materia": "administrativo",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2025-11-04",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-gobierno-digital/",
+        "md": null,
+        "json": "datos/puebla/ley-gobierno-digital.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Gobierno_Digital_para_el_Estado_de_Puebla_y_sus_Municipios_T5_04112025.pdf",
+      "total_articulos": 54
+    },
+    {
+      "id": "puebla/ley-comision-derechos-humanos",
+      "nombre": "Ley de la Comisión de Derechos Humanos del Estado de Puebla",
+      "nombre_corto": "Ley de la CDH Puebla",
+      "materia": "derechos-humanos",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2024-10-04",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-comision-derechos-humanos/",
+        "md": null,
+        "json": "datos/puebla/ley-comision-derechos-humanos.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_la_Comision_de_Derechos_Humanos_del_Estado_de_Puebla_T5_04102024.pdf",
+      "total_articulos": 73
+    },
+    {
+      "id": "puebla/ley-propiedad-condominio",
+      "nombre": "Ley que Regula el Régimen de Propiedad en Condominio para el Estado de Puebla",
+      "nombre_corto": "Ley de Condominio Puebla",
+      "materia": "civil",
+      "jurisdiccion": "puebla",
+      "estado": "vigente",
+      "fecha_documento": null,
+      "ultima_reforma": "2021-01-07",
+      "fuente": "Orden Jurídico Poblano (Periódico Oficial del Estado de Puebla)",
+      "archivos": {
+        "pdf": "fuentes/puebla/ley-propiedad-condominio/",
+        "md": null,
+        "json": "datos/puebla/ley-propiedad-condominio.json"
+      },
+      "procesado": true,
+      "url_fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_que_Regula_el_Regimen_de_Propiedad_en_Condominio_para_el_Estado_de_Puebla_7ene2021.pdf",
+      "total_articulos": 67
     }
   ]
 }
